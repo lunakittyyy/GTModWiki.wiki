@@ -1,7 +1,7 @@
 As of the Launch Sale Flashback, input is handled differently depending on platform. SteamVR uses native SteamVR input while Oculus uses XRNodes.
 
 # ControllerInputPoller
-If you **don't** need to use either the left stick entirely or the clicking on the right stick, you can just use ``ControllerInputPoller`` which handles that for you. Below is the inputs supported by ``ControllerInputPoller``:
+If you **don't** need to use either the left stick entirely or the clicking on the right stick, you can just use ``ControllerInputPoller`` which handles that for you. Below are the input fields you can use from ``ControllerInputPoller``:
 
 ![image](https://github.com/lunakittyyy/GTModWiki/assets/17483712/14dbd912-7c82-4f38-a2a5-31a83424c359)
 
