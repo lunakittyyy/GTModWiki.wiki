@@ -1,4 +1,4 @@
-Welcome to the GTModWiki! Look on the right for the instructions.
+Welcome to the GTModWiki! Look on the right for the instructions. Currently it is focused on migrating to Unity 2022.
 
 # What is different?
 
