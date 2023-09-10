@@ -15,7 +15,7 @@ if (ControllerInputPoller.instance.rightControllerPrimaryButton)
 ```
 # Extended Input
 This is only needed if you have to use the left stick or the clicking on the right stick.
-Because input is now different across platforms, you'll need to detect if you're using Steam in some way adapt to it in your mod.
+Because input is now different across platforms, you'll need to detect if you're using Steam in some way & adapt to it in your mod.
 
 Here is a basic example on how to do that:
 
