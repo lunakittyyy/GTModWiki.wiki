@@ -1,7 +1,7 @@
 As of the Launch Sale Flashback update, Gorilla Tag now runs on Unity 2022.3.2f1 using the Universal Render Pipeline.
 This means that any custom asset made for any update before this will not work right.
 
-# Make a compatible project
+# Making a compatible project
 You'll need to have an XR compatible URP project for your assets to look correct ingame.
 
 Make a URP project for 2022.3.2f1 (which you can do with the template).
