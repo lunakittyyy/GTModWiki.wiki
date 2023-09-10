@@ -30,3 +30,5 @@ Now, click Export and Export All.
 Select a folder you want to export the assets to and click Select Folder.
 
 After a small wait, you will now have all the assets within that bundle on your computer that you can move into a URP + XR compatible, Unity 2022 project as described in "Make a compatible project".
+
+![image](https://github.com/lunakittyyy/GTModWiki/assets/17483712/abe9c87e-ab6d-4aab-a72d-81a9f7478200)
