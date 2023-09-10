@@ -15,7 +15,7 @@ Select OpenXR in Plugin Providers and in Interaction Profiles add Oculus Touch a
 Any assets you make should look correct ingame.
 
 # Ripping AssetBundles for porting
-Many times, we don't have the source Unity project or models for our AssetBundles. We can get at least somewhere with [AssetRipper](https://github.com/AssetRipper/AssetRipper)!
+Many times, we don't have the source Unity project or models for our AssetBundles so we can't just copy-paste our assets in. We can get at least somewhere with [AssetRipper](https://github.com/AssetRipper/AssetRipper)!
 
 Open AssetRipper, click File, and Open.
 
