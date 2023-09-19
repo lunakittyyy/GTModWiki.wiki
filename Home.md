@@ -11,5 +11,5 @@ Welcome to the GTModWiki! Look on the right for the instructions. Currently it i
   * The Trigger and Grip always invoke a haptic on Steam. This is likely unfixable as it is a part of the SteamVR input system
   * Oculus uses XRNodes
 ## What does that mean for players?
-* Old mods or custom cosmetics will only display in a single eye
+* Old mods with custom assets or custom cosmetics will only display in a single eye
 * Inputs on mods may be broken on Steam depending on implementation 
