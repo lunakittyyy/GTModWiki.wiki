@@ -24,5 +24,6 @@ bool rightStickClick;
 bool IsSteamVR = Traverse.Create(PlayFabAuthenticator.instance).Field("platform").GetValue().ToString().ToLower() == "steam";
 
 if (IsSteamVR) { rightStickClick = SteamVR_Actions.gorillaTag_RightJoystickClick.GetState(SteamVR_Input_Sources.RightHand); }
-else { ControllerInputPoller.instance.rightControllerDevice.TryGetFeatureValue(CommonUsages.primary2DAxisClick, out RightStickClick); }
+else { ControllerInputPoller.instance.rightControllerDevice.TryGetFeatureValue(CommonUsages.primary2DAxisClick, out rightStickClick); }
 ```
+Note that you have to define ``IsSteamVR`` at an appropriate time, i.e. with Utilla's initialization event. If you attempt to do this too early, the PlayFabAuthenticator instance will be null and it will not work.
